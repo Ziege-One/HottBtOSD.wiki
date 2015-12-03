@@ -4,6 +4,8 @@
 
 [[Installation guide]]
 
-## [[Panel descriptions]]
+## [[Software]]
 
 [[Airspeed]]
+
+## [[Hardware]]
