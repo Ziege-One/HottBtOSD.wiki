@@ -1,0 +1,9 @@
+### Anschuß an den Sender
+
+Es gibt mehere Möglichkeiten an die Telemetrie Daten zukommen 
+
+1. Über das interne Bluetooth Modul im Sender (DIY Bluetooth Modul [Link](http://fpv-community.de/showthread.php?26174-Neue-%DCbertragungswege-f%FCr-den-MyFlyDream-AAT-Auto-Antenna-Tracker&p=354274&viewfull=1#post354274))   
+
+2. Über das externe Bluetooth Modul am DATA Port des Sender (DIY Bluetooth Modul [Link](http://www.multikopter-forum.de/graupner/1698-eigenbau-bluetooth-modul-am-graupner-mz-24-a.html))
+
+3. Über Kabel am DATA Port des Sender 
