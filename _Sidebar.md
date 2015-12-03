@@ -1,11 +1,13 @@
 #[[Home]]
 
-[[Introduction]]
-
-[[Installation guide]]
+[[Übersicht]]
 
 ## [[Software]]
 
-[[Airspeed]]
+[[Arduino Software]]
 
 ## [[Hardware]]
+
+[[Anschuß an den Sender]]
+
+[[Bluetooth Module]]
