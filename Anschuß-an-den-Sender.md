@@ -7,3 +7,7 @@ Es gibt mehere Möglichkeiten an die Telemetrie Daten zukommen
 2. Über das externe Bluetooth Modul am DATA Port des Sender (DIY Bluetooth Modul [Link](http://www.multikopter-forum.de/graupner/1698-eigenbau-bluetooth-modul-am-graupner-mz-24-a.html))
 
 3. Über Kabel am DATA Port des Sender 
+
+
+Bluetooth Modul an das MinimOSD 
+![](https://github.com/Ziege-One/HottBtOSD/blob/master/Docu/HottBtOSD_wire.jpg?raw=true)
