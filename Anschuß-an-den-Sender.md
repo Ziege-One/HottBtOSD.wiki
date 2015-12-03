@@ -9,5 +9,8 @@ Es gibt mehere Möglichkeiten an die Telemetrie Daten zukommen
 3. Über Kabel am DATA Port des Sender 
 
 
-Bluetooth Modul an das MinimOSD 
+Bluetooth Modul an das MinimOSD (für 1 und 2)
 ![](https://github.com/Ziege-One/HottBtOSD/blob/master/Docu/HottBtOSD_wire.jpg?raw=true)
+
+Servostecker an das MinimOSD (für 3)
+Bild folgt!
