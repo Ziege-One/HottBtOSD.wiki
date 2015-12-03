@@ -34,4 +34,4 @@ Für externes Bluetooth (DATA Port)
 Fertig gekoppelt  
 
 **Achtung es wird nur über die Pin gekoppelt.**
-**Bedeutet der Master verbindet sich mit allen Slaves die die gleich Pin haben**
+**Bedeutet der Master verbindet sich mit allen Slaves die die gleiche Pin haben**
