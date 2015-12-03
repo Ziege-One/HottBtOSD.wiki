@@ -1,6 +1,10 @@
-### HottBtOSD
+# HottBtOSD
 
-Telemetrie Daten von Sender in die Videobrille
+### IDE ARDUINO 1.0.6
+
+## Beschreibung
+
+Anzeigen der Telemetrie Daten von Hott Sendern in die Videobrille (Monitor)
 
 ## Video
 
