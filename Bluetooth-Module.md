@@ -12,7 +12,7 @@ Für externes Bluetooth (DATA Port)
 3. Jetzt die Baudrate entsprechend änder 115200 oder 19200 Baud  
 4. Eingabe AT (Enter) Antwort OK (Baudrate ok! wenn nicht von vorne)  
 5. Eingabe AT+NAMExxx (Enter) Antwort OKsetname (xxx steht für den Namen zB. MX-16)  
-6. Eingbe AT+PINxxxx (Enter) Antwort OKsetname (xxxx steht für den Pin zB. 1234)  
+6. Eingbe AT+PINxxxx (Enter) Antwort OKsetPIN (xxxx steht für den Pin zB. 1234)  
 Fertig das Modul kann jetzt unter dem eingebenen Name gefunden werden (Smartphone)  
 
 ## Master HC-05  
