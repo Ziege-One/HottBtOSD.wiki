@@ -33,4 +33,5 @@ Für externes Bluetooth (DATA Port)
 9. Eingabe AT+INIT (Enter) Antwort keine (Led Blink 2mal schnell dann Pause)(Slave Modul leuchtet dauerhaft)  
 Fertig gekoppelt  
 
-**Achtung es wird nur über die Pin gekoppelt das Bedeutet der Master verbindet sich mit allen Slaves die die gleich Pin haben **
+**Achtung es wird nur über die Pin gekoppelt.**
+**Bedeutet der Master verbindet sich mit allen Slaves die die gleich Pin haben**
