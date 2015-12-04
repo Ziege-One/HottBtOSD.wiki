@@ -2,6 +2,8 @@
 
 [[Übersicht]]
 
+[[Stückliste]]
+
 ## [[Software]]
 
 [[Arduino Software]]
