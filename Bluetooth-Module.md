@@ -19,7 +19,7 @@ Fertig das Modul kann jetzt unter dem eingebenen Name gefunden werden (Smartphon
 
 ## Master HC-05  
 Serieller Montior öffnen (in Arduino)  
-ComPort wählen, _CR und LF(Sowohl NL als auch CR)_ , Baud 34800 (default)  
+ComPort wählen, _CR und LF (Sowohl NL als auch CR)_ , Baud 34800 (default)  
 Taste am Modul drücken und Spannung einschalten (nach ca 5s loslassen) (Modul blink langsam)  
 1. Eingabe AT (Enter) Antwort OK (Wenn nicht Baudrate testen oder Verkabelung prüfen)  
 2. Eingabe AT+ORGL (Enter) Antwort OK (Reset to default)  
