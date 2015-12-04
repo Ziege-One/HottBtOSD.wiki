@@ -13,4 +13,4 @@ Bluetooth Modul an das MinimOSD (für 1 und 2)
 ![](https://github.com/Ziege-One/HottBtOSD/blob/master/Docu/HottBtOSD_wire.jpg?raw=true)
 
 Servostecker an das MinimOSD (für 3)
-Bild folgt!
+![](https://github.com/Ziege-One/HottBtOSD/blob/master/Docu/HottDATAOSD_wire.jpg?raw=true)
