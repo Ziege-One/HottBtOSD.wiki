@@ -14,3 +14,6 @@ Bluetooth Modul an das MinimOSD (für 1 und 2)
 
 Servostecker an das MinimOSD (für 3)
 ![](https://github.com/Ziege-One/HottBtOSD/blob/master/Docu/HottDATAOSD_wire.jpg?raw=true)
+
+Sender mit DIY Bluetooth Links über DATA Port Rechts inter abgegriffen.
+![](https://github.com/Ziege-One/HottBtOSD/blob/master/Docu/Sender_Bluetooth.jpg?raw=true)
